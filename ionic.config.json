@@ -1,0 +1,7 @@
+{
+  "name": "toumai-frontend",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
